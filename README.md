@@ -1,1 +1,2 @@
-# EcoLife-AI-
+# EcoLife AI
+Hackathon starter project.
